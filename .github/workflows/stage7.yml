@@ -1,0 +1,59 @@
+name: stage-upload9
+on:
+  workflow_dispatch:
+    inputs:
+      page_url:
+        description: Public tmpfiles page URL of the file
+        required: true
+        default: https://tmpfiles.org/
+      dest_path:
+        description: Repo path to write
+        required: true
+        default: upload9/file.bin
+      expected_size:
+        description: Expected byte size
+        required: true
+        default: '1'
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch file and commit it
+        env:
+          PAGE_URL: ${{ inputs.page_url }}
+          DEST_PATH: ${{ inputs.dest_path }}
+          EXPECTED_SIZE: ${{ inputs.expected_size }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, re, urllib.request, pathlib
+          page_url = os.environ["PAGE_URL"]
+          dest = os.environ["DEST_PATH"]
+          exp = int(os.environ["EXPECTED_SIZE"])
+          req = urllib.request.Request(page_url, headers={"User-Agent": "Mozilla/5.0"})
+          html = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+          m = re.search(r'https://tmpfiles\.org/dl/[^"\' <>]+', html)
+          if not m:
+              raise SystemExit("download link not found")
+          url = m.group(0)
+          print("Found:", url, flush=True)
+          pathlib.Path(dest).parent.mkdir(parents=True, exist_ok=True)
+          with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=240) as r, open(dest, "wb") as f:
+              while True:
+                  c = r.read(1 << 20)
+                  if not c:
+                      break
+                  f.write(c)
+          size = os.path.getsize(dest)
+          print("Downloaded bytes:", size, flush=True)
+          if size != exp:
+              raise SystemExit("unexpected file size")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST_PATH"
+          git commit -m "Stage $DEST_PATH"
+          git push
