@@ -1,0 +1,118 @@
+TWIST REALM - Episode 006: "NEVER OPEN THE DOOR WITH YOUR OWN NAME" (concept 12 of the 30-video plan, Ethan returns)
+Sunday connected-universe slot: 2026-12-27 at 13:45 IST.
+Video file: out/vyrox_twist_realm_ep006_never_open_the_door_with_your_own_name.mp4
+Thumbnails: out/twist6_thumbnail_169.jpg (1920x1080), out/twist6_thumbnail_916.jpg (1080x1920)
+
+TITLE
+Never Open the Door With Your Own Name | TWIST REALM
+
+DESCRIPTION
+Ethan wakes in a long hotel corridor. Every door has a brass name plate, and every plate says the same word: ETHAN. Behind each door is a different version of him: one still sixteen in his old bedroom, one who never left town, one soaked and shaking from the rain. Each one tells him something about the life he never lived. But the calm older version at the end of the corridor already knows what Ethan will choose next. He says it before Ethan moves. Then he says the words from Episode 001: he is the one who took Ethan's place, and he has been waiting for Ethan to open this door. When Ethan steps back, the name plate on the door behind him has changed. Watch until the end. You won't expect the name on the door. Welcome to TWIST REALM, every ending hides a secret. Subscribe for more cinematic animated mysteries, suspenseful stories and unexpected plot twists. #TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+TAGS (15)
+mystery animation, animated mystery, plot twist stories, 3D animation, cinematic animation, suspense stories, mystery shorts, animated thriller, hotel corridor, name plate door, twist ending, scary mystery story, surreal story, Twist Realm, VYROX
+
+HASHTAGS
+#TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+PINNED COMMENT (for Vexor to pin; the API cannot pin)
+Which door would you have opened? 🚪 The old bedroom, the town he never left, the rain, or the door with your own name? Tell me below! 👇 Follow Twist Realm so you see which door opens next!
+
+FIVE TITLE OPTIONS
+1. Never Open the Door With Your Own Name | TWIST REALM (used)
+2. Every Door on His Floor Said ETHAN... | TWIST REALM
+3. The Hotel Where Every Door Was Him | TWIST REALM
+4. Four Doors. Four Versions of Ethan. One Wrong Choice. | TWIST REALM
+5. He Opened the Wrong Door... | TWIST REALM
+
+THUMBNAIL PROMPT (drawn for both sizes in web19/thumb.html)
+Premium cinematic 3D animated thriller thumbnail, deep midnight blue and charcoal with electric blue highlights, high contrast. Left: Ethan, 22, messy dark brown hair, brown eyes, navy blue hoodie, scared, in cold blue corridor light. Right: a row of hotel doors with brass name plates reading ETHAN, the mid door glowing electric blue with an older, calm Ethan looking out. Large bold white condensed headline "NEVER OPEN THE DOOR WITH YOUR OWN NAME" with "YOUR OWN NAME" in electric blue. Small RULE chip. Small TWIST REALM mark and tagline "EVERY ENDING HIDES A SECRET." No other text, no watermark.
+
+STORY AND TIMELINE (89.00 s, 30 fps, 2670 frames)
+Hook 0.00-13.20: hotel corridor, every door has a brass plate. Frame 0 shows the rule "NEVER OPEN THE DOOR WITH YOUR OWN NAME".
+  0.15 "Every door on this floor had his name." (scary line lands inside the first 2 seconds)
+  3.00 "Ethan woke in a long hotel corridor. He did not remember checking in."
+  7.90 "Every door was brass. Every name plate said the same word. Ethan."
+Door 1, old bedroom 13.20-29.90:
+  13.00 "He opened the first door. His old bedroom. He was sixteen again."
+  Warm gold memory 17.80-23.20 (the one warm beat): 18.25 mom's voice "Ethan! Dinner's ready!"
+  21.10 "His mother was calling him for dinner. A memory someone took from him."
+  25.25 young Ethan: "I never left this room."
+  Door 2, the town he never left 29.90-36.40:
+  27.10 "The second door showed the life he never chose."
+  30.30 town Ethan: "I never left town. I stayed. I was happy."
+  Door 3, rain inside 36.40-42.40:
+  35.10 "The third door was open. Rain was falling inside."
+  38.70 rain Ethan (shaking): "I came back for you. It is so cold."
+Corridor end 42.40-46.90:
+  42.40 "At the end of the corridor, the last door was already open."
+Turning point 46.90-64.60 (the calm older version; his voice is the SAME voice as Ethan):
+  46.80 calm double: "You already know what you will choose."
+  50.30 Ethan: "I have not decided anything."
+  53.00 calm double: "You will step back. Then you will look at the door behind you."
+  56.70 "He said it before Ethan moved."
+  59.60 calm double: "I am the one who took your place. I have been waiting for you to open this door." (the Episode 001 sentence)
+Ending 64.60-77.60:
+  64.30 "Then Ethan stepped back."
+  66.70 "Behind him, the name plate on his own door was changing." (plate glitches 69.00-71.00)
+  71.30 "It no longer said Ethan." (plate reads ELIAS from 71.00)
+  73.30 "It said Elias."
+  75.05 "A name he had never heard."
+  77.60 hard cut to black.
+End 77.60-80.80: black, big line "YOU OPENED THE WRONG DOOR."
+  77.85 calm double: "You opened the wrong door."
+End card 80.80-89.00:
+  81.10 "Follow so you see which door opens next." (follow ask WITH a reason, on screen too; + FOLLOW button on screen from 81.55, pulses for the last 3 seconds from 86.00)
+  84.20 "Which door would you have opened? Tell me below." (easy end question, spoken and big on screen)
+  86.00-89.00 the + FOLLOW button pulses for the last 3 seconds.
+
+CHARACTER LOCK
+Ethan: 22, messy dark brown hair, brown eyes, navy hoodie. Same locked reference art as Episode 001, 002 and 003: assets/img/twist1/ref_ethan.jpg.
+Calm older double: same face, older and tired: assets/img/twist1/ref_older_ethan.jpg (own Episode 001 asset).
+Voices: narrator en-US-AndrewNeural (deep, calm). Ethan AND the calm double are both en-US-BrianNeural, same voice and microphone; the calm one is only a little slower and lower so the viewer hears they are the same person. Young Ethan: BrianNeural faster/higher. Town Ethan: en-GB-RyanNeural. Rain Ethan: en-US-GuyNeural with a shaking tremolo. Mother: en-US-JennyNeural (warm gold memory only).
+
+THE FOUR WEAKNESS FIXES (all in)
+1. Rule stated on frame 0 ("NEVER OPEN THE DOOR WITH YOUR OWN NAME") and in the title ("Never Open the Door With Your Own Name | TWIST REALM").
+2. Scary line spoken inside the first 2 seconds: "Every door on this floor had his name." starts at 0.15 s, ends at 2.07 s.
+3. Follow ask with a reason, spoken and on screen, before the end question: "Follow so you see which door opens next." at 81.10 s, text on screen from 80.95 s, + FOLLOW button on screen and pulsing for the last 3 seconds (86.00-89.00 s).
+4. One easy end question, spoken and on screen: "Which door would you have opened?" at 84.20 s, big on screen from 81.2 s and pulsing on the spoken line.
+
+FILE CHECKS (final file out/vyrox_twist_realm_ep006_never_open_the_door_with_your_own_name.mp4, 32,423,711 bytes)
+Length: 89.00 s (00:01:29.00), 30 fps, 2670 frames
+Video: H.264 High 1080x1920 (9:16), yuvj420p, 2710 kb/s
+Audio: AAC LC stereo 48000 Hz, 195 kb/s
+Loudness (EBU R128 on final file): -14.0 LUFS integrated, LRA 2.5 LU, true peak -1.9 dBFS
+First 2 s (volumedetect): mean -15.3 dB, max -3.5 dB
+Decode check: clean, exit 0
+Frames checked: out/twist6_final/sheet.jpg (56 frames, 0-89 s) and out/twist6_frame0.jpg
+Render source: out/twist6_video_540.mp4 (segments 1-3 x 534 frames, plus fixed part 482 + 52 + 180 + 354 frames after the plate fix; 2670 frames total), scaled to 1080x1920 + unsharp
+
+AUDIO CHECKS
+Master assets/audio/twist6_master.wav: -14.0 LUFS, LRA 2.5 LU, peak -1.9 dBFS (compressor + limiter chain on twist6_final.wav, volume gain 5.7 dB, limiter 0.80)
+Mix report: assets/audio/twist6_mix_report.json
+Voice over ducked music (SBR): mean 21.4 dB, min 10.7 dB (quietest line c01 under the calm-room impact). No overlap of voice lines (overlaps: none).
+Note: like Episode 005, the ducked music sits well under the voice on most lines; the quietest line keeps 10.7 dB.
+All music and effects synthesized (src/audio_twist6.py): hotel air tone and neon buzz, corridor creaks, door latch + wooden creaks, footsteps, heartbeats, rain inside the room, brass-plate glitch scrape, warm music-box/choir/pad for the mother memory, cold drone and strings for the calm double, end-card chimes. No copyrighted audio.
+
+VIDEO CHECKS
+Original art drawn in canvas by us (web19/scene.js): hotel corridor with brass name plates, the bedroom, the warm gold dinner memory, the town, the rain room, the calm room, the plate close-up (ETHAN to ELIAS), black ending and end card. Only the locked Ethan face art comes from our own Episode 001 assets. No copyrighted footage. Picture and captions share timings from out/twist6_timeline.json. Image generation was not available, so the art is drawn in canvas, same as Ep 003, 004 and 005.
+
+PRE-UPLOAD CHECKLIST (twistrealm_strategy.md, 9 points)
+1. First 2 seconds make you curious: YES. Frame 0 is the rule over the corridor of doors that all say ETHAN; the voice line starts at 0.15 s and ends at 2.07 s; loud hit at 0.0.
+2. Story is easy to follow: YES. One man, one corridor, four doors, four versions of him, one calm double, one changed name plate.
+3. No useless scene or line: YES. Every shot carries one beat; all 25 spoken lines move the story.
+4. Characters look the same: YES. Same locked Ethan art in every door; the calm double uses our own older-Ethan ref with the same face, hair and hoodie colour.
+5. Voice and music are clear: YES. Voice 10.7 dB or more above ducked music; loudness -14.0 LUFS.
+6. Ending has a real twist: YES. The calm double says the choice before Ethan makes it and repeats the Episode 001 line; when Ethan steps back, his own door plate no longer says ETHAN but ELIAS, then hard cut to black with "You opened the wrong door."
+7. Title matches the video: YES. "Never Open the Door With Your Own Name | TWIST REALM" is the exact story and the frame-0 rule.
+8. Feels original: YES. New place, new corridor, new versions, new synthesized score, all art new.
+9. Captions read well on a phone: YES. Bold white, electric blue key words, 2 lines, lower middle (y ~1385), timed to the real voice track. Checked on frames.
+
+UPLOAD
+Status: NOT UPLOADED. Built and checked only.
+Planned: Public upload on 2026-12-27 at 13:45 IST, account youtube_cheth-bonito (VYROX, UC661tVGgTgdupwsP6_-YUOA), categoryId 24 (Entertainment), made for kids false, language English.
+Vexor's rule: max two uploads a day. Ep 006 is the Sunday connected-universe slot (Ethan returns).
+Thumbnail is not set by the API; add out/twist6_thumbnail_169.jpg (or _916) in YouTube Studio. Pinned comment must be pinned by hand in Studio (the API cannot pin).
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED (planned for 2026-12-27 13:45 IST).
