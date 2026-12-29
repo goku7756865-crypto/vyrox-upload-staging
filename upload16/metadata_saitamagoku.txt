@@ -1,0 +1,85 @@
+VYROX® — YouTube Short metadata (SAITAMA vs GOKU: Who Wins?)
+Built 2026-12-29. NOT UPLOADED.
+Slot: 2027-01-01 1:45pm IST, channel VYROX (youtube_cheth-bonito).
+
+Title:
+Saitama vs Goku: Who Wins? 😱 | VYROX
+
+Description:
+One punch. One Saiyan. One of them finally bleeds. One ends every fight in one hit. One fights gods.
+
+Saitama's case: one punch ends every fight, and he has never been hurt. His serious punch split the sky in half.
+Goku's case: Ultra Instinct moves before he thinks. Instant Transmission puts him behind you in a blink.
+The turn: Goku dodges punch after punch. One moment it looks like Goku has won.
+The verdict: Goku wins. Saitama never landed a hit.
+
+Who wins? Did Goku dodge his way to the win, or does one punch end it? Tell me in the comments, and follow for the next matchup.
+#VYROX #Saitama #Goku #OnePunchMan #DragonBall #WhatIf #Anime #Shorts
+
+Tags (24, total tag text 378 characters including separators):
+saitama vs goku, saitama vs goku who wins, saitama, goku, one punch man, one punch, ultra instinct, dragon ball super, one punch man vs dragon ball, anime debate, anime what if, anime power scaling, who would win, goku ultra instinct, instant transmission, saitama one punch man, son goku, anime shorts, 1v1, anime matchup, vyrox, goku vs saitama debate, serious punch, anime vs
+
+Hashtags:
+#VYROX #Saitama #Goku #OnePunchMan #DragonBall #WhatIf #Anime #Shorts
+
+Category:
+24 (Entertainment)
+
+Pinned comment (for Vexor to pin; the API cannot pin):
+Goku wins? Saitama wins? 🥊 Goku never gave him one clean hit, but one punch is all Saitama needs. Drop your pick below! 👇 Follow VYROX for the next fight.
+
+The two cases:
+Saitama (One Punch Man) — One punch ends every fight. He has never been hurt. His serious punch split the sky in half, and he jumped back from the moon in one leap. Voice lines (en-US-BrianNeural, slow and flat): "One punch. That's it." / "Serious Punch." / "Okay. Now I'm mad."
+Goku (Dragon Ball Super) — Ultra Instinct moves before he thinks. Instant Transmission puts him behind you in a blink. Voice lines (en-US-SteffanNeural): "Too slow!" / "Behind you." / "Missed!"
+The turn: 31.00-34.20 Saitama throws a huge punch. Goku leans back and dodges it. Stamp "DODGED!", Goku line "Missed!", lines "ONE MOMENT: IT LOOKS LIKE GOKU HAS WON."
+The verdict: 34.20-36.60 Goku stands untouched with Ultra Instinct. Saitama is down with X eyes. A scoreboard shows "0 HITS LANDED". Stamp "GOKU WINS". Narrator: "Goku wins. Saitama never landed a hit." Lines: "SAITAMA NEEDS ONE HIT." / "GOKU NEVER GAVE HIM ONE."
+The controversial pick: GOKU WINS, because a one-punch win still needs the punch to land. Saitama fans will argue that one serious punch ends it; Goku fans will argue Ultra Instinct never lets it land. Both sides are asked to pick in the comments. No comment screenshots or comment chips were used (no comments were read for this video). No art or assets were copied from other channels. All art is drawn in canvas (web29/scene.js). All audio is synthesized (src/audio_saitamagoku.py).
+
+Timing (43.60 s, same structure as out/vyrox_goku_vs_luffy.mp4):
+0.00-4.60  Hook. Frame 0 shows "SAITAMA vs GOKU" big with "WHO WINS?" under it and both faces split screen (Saitama left, Goku right), chip "SAITAMA vs GOKU · THE 1v1 DEBATE". 0.12 "One punch. One Saiyan. One of them finally bleeds." (ends 2.69). 2.70 "One ends fights in one hit. One fights gods." (ends 4.58). On screen: "ONE PUNCH ENDS EVERY FIGHT." / "ONE MAN FIGHTS GODS." / "ONE OF THEM FINALLY BLEEDS."
+4.60-9.80  ROUND 1 · SAITAMA: ONE PUNCH. 4.68 "Saitama's case: one punch ends every fight." (ends 7.22). 7.45 Saitama: "One punch. That's it." (ends 8.90). Lines: "EVERY FIGHT ENDS IN ONE HIT." Emblem: one golden impact burst, Saitama and one huge red glove, hit marker "1".
+9.80-15.00  ROUND 1 · GOKU: ULTRA INSTINCT. 9.88 "Goku's case: Ultra Instinct moves before he thinks." (ends 12.88). 13.15 Goku: "Too slow!" (ends 13.86). Lines: "HE MOVES BEFORE HE THINKS." Emblem: golden aura, silver-blue ring, afterimages.
+15.00-20.00  ROUND 2 · SAITAMA: SERIOUS PUNCH. 15.08 "Saitama's serious punch split the sky in half." (ends 17.36). 17.55 Saitama: "Serious Punch." (ends 18.46). Lines: "ONE PUNCH SPLIT THE SKY IN HALF." Emblem: bright crack splitting the sky, torn clouds, Saitama with a huge red glove.
+20.00-25.60  ROUND 2 · GOKU: INSTANT TRANSMISSION. 20.08 "Goku's Instant Transmission puts him behind you in a blink." (ends 22.76). 23.75 Goku: "Behind you." (ends 24.33). Lines: "HE CAN BE BEHIND YOU IN ONE BLINK." Emblem: Goku vanishes from the left, appears behind Saitama on the right with blue teleport rings.
+25.60-31.00  ROUND 3 · SAITAMA: MOON JUMP. 25.68 "Saitama jumped from the moon in one leap." (ends 27.55). 27.75 Saitama: "Okay. Now I'm mad." (ends 29.25). Lines: "HE JUMPED BACK FROM THE MOON." Emblem: Saitama on a crescent moon, Earth below, dashed jump arc.
+31.00-34.20  THE TURN · GOKU: GOKU DODGES. 31.08 "One moment: it looks like Goku has won." (ends 33.00). 33.02 Goku: "Missed!" (ends 33.48). Stamp "DODGED!". Emblem: Saitama's huge red glove flies past Goku, who leans back untouched. Lines: "ONE MOMENT: IT LOOKS LIKE GOKU HAS WON."
+34.20-36.60  THE VERDICT · GOKU: GOKU WINS. 34.30 "Goku wins. Saitama never landed a hit." (ends 36.53). Stamp "GOKU WINS". Emblem: Saitama down with X eyes, Goku untouched with Ultra Instinct, scoreboard "0 HITS LANDED". Lines: "SAITAMA NEEDS ONE HIT." / "GOKU NEVER GAVE HIM ONE."
+36.60-43.60  End card. Follow ask with reason first: 36.78 "New matchup every week. Follow so you never miss one." (ends 39.57). On screen: "NEW MATCHUP EVERY WEEK", "FOLLOW SO YOU NEVER MISS ONE", "+ FOLLOW". Then the question in the last seconds: 40.10 "Who wins? Tell me in the comments." (ends 42.00). On screen from 39.95: "WHO WINS?", "TELL ME IN THE COMMENTS", "COMMENT YOUR PICK", "FOLLOW FOR THE NEXT MATCHUP", "+ FOLLOW" pulsing last seconds, impact ring at 42.70.
+
+File:
+out/vyrox_saitama_vs_goku.mp4 (56,072,815 bytes)
+Format: 1080x1920 (9:16) · 30 fps · H.264 High + AAC LC stereo 48 kHz
+Length: 43.60 s (00:00:43.60), 30 fps, 1308 frames
+Loudness (EBU R128 on final file): -14.0 LUFS integrated, LRA 2.2 LU, true peak -1.4 dBFS
+First 2.0 s: -14.3 LUFS
+Decode check: clean, exit 0
+Frame sheet: out/saitamagoku_final/sheet.jpg; frame 0: out/saitamagoku_frame0.jpg; hook strip: out/saitamagoku_final/hook_strip_0-2.7s.jpg
+Hook line 1 spoken 0.12-2.69; second hook line 2.70-4.58 (ends before 4.60); voices 10.7 to 18.3 dB over ducked music
+Preview frames: out/saitamagoku_preview/
+Render source: out/saitamagoku_video_540.mp4 (2 chunks: 0-654, 654-1308, rc=0), scaled to 1080x1920 + unsharp
+
+Audio checks:
+Master assets/audio/saitamagoku_master.wav: -14.01 LUFS (master check), true peak -1.49 dBFS (final AAC file: -1.4 dBFS)
+Mix report: assets/audio/saitamagoku_mix_report.json
+SBR (voice over ducked music): mean 14.6 dB, min 10.7 dB (hook line 1); all lines 10.7 to 18.3 dB; no overlap of voice lines
+Voices (edge-tts): en-US-AndrewNeural (narrator), en-US-SteffanNeural (Goku), en-US-BrianNeural (Saitama, slow and flat)
+Voice lines: assets/voice/saitamagoku/ (gen_voices.py, 17 mp3, lines.json)
+All music and effects synthesized (src/audio_saitamagoku.py), same score arrangement as out/vyrox_goku_vs_luffy.mp4. No copyrighted audio.
+
+Video checks:
+All visuals drawn procedurally in canvas (web29/scene.js): original Saitama head (bald egg head, white cape, yellow suit, red glove; bored, serious, mad and down moods), Goku head from web27 (spiky hair, silver eyes, orange gi, golden aura). Original beat emblems: one-punch impact burst with hit marker "1", Ultra Instinct ring with afterimages, Serious Punch sky split with torn clouds, Instant Transmission vanish and reappear, Moon Jump with crescent moon and Earth, Goku leaning back from Saitama's punch, and the verdict with Saitama down, Goku untouched and "0 HITS LANDED". No copyrighted footage.
+
+Thumbnails:
+out/saitamagoku_thumbnail_169.jpg (1920x1080, 287,385 bytes), out/saitamagoku_thumbnail_916.jpg (1080x1920, 273,383 bytes). Drawn in web29/thumb.html. Split screen yellow (Saitama) and orange (Goku) with both faces, "SAITAMA vs GOKU" big, "WHO WINS?" under it, VYROX® mark.
+
+UPLOAD
+Status: NOT UPLOADED. Built and checked on 2026-12-29.
+Staged for the upload tool in goku7756865-crypto/vyrox-upload-staging on main, folder upload16:
+upload16/saitamavsgoku.mp4 — commit 53bad98f32f6203708a66f5a881dcaec418468d8 — 56,072,815 bytes
+upload16/saitamagoku_thumb_169.jpg — commit fb3e043d8e7b5987b20b05733290fc9b10fd8c20 — 287,385 bytes
+upload16/saitamagoku_thumb_916.jpg — commit 46218435a3fbdaf047a198faba57b86b69cd2eb0 — 273,383 bytes
+upload16/metadata_saitamagoku.txt — staged copy of this file (same bytes)
+Thumbnail is not set by the API; add out/saitamagoku_thumbnail_916.jpg (or _169) in YouTube Studio. Pinned comment must be pinned by hand in Studio (the API cannot pin).
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED.
