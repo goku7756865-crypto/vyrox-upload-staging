@@ -1,0 +1,91 @@
+VYROX® — YouTube Short metadata (GOJO vs SUKUNA: Who Wins?)
+Built 2026-12-29. NOT UPLOADED.
+Slot: 2026-01-03 1:45pm IST, channel VYROX (youtube_cheth-bonito).
+
+Title:
+Gojo vs Sukuna: Who Wins? 😱 | VYROX
+
+Description:
+Infinity versus a domain that never misses. One man cannot be touched. One will not stay down.
+
+Gojo's case: Infinity stops every attack before it touches him. Sukuna's open-barrier domain can still reach him, and Gojo's answer is Hollow Purple, which erases everything in its path.
+Sukuna's case: Malevolent Shrine has no barrier and cuts everything inside. His open-barrier domain reaches Gojo even inside Infinity.
+The turn: Hollow Purple lands, and for one moment it looks over. Then Sukuna is still standing, and he is smiling.
+
+Who wins? Does Infinity hold, or does the King of Curses cut through? You decide. Tell me in the comments, and follow for the next matchup.
+#VYROX #Gojo #Sukuna #JujutsuKaisen #Anime #WhatIf #AnimeDebate #Shorts
+
+Tags (24, total tag text 366 characters including separators):
+gojo vs sukuna, gojo vs sukuna who wins, gojo satoru, ryomen sukuna, jujutsu kaisen, hollow purple, malevolent shrine, domain expansion, domain clash, infinity, open barrier domain, anime debate, anime what if, anime power scaling, who would win, gojo vs sukuna debate, sukuna vs gojo, jjk, anime shorts, 1v1, anime matchup, vyrox, king of curses, strongest sorcerer
+
+Hashtags:
+#VYROX #Gojo #Sukuna #JujutsuKaisen #Anime #WhatIf #AnimeDebate #Shorts
+
+Category:
+24 (Entertainment)
+
+Made for kids:
+false
+
+Pinned comment (for Vexor to pin; the API cannot pin):
+Gojo wins? Sukuna wins? 😱 Infinity stops every attack, but Sukuna's domain can still reach him. Drop your pick below! 👇 Follow VYROX for the next fight.
+
+The three exchanges:
+Exchange 1: Sukuna's Domain versus Gojo's Infinity. Gojo's Infinity stops every attack before it lands. Sukuna's Malevolent Shrine has no barrier and cuts everything inside.
+Exchange 2: Sukuna's open-barrier domain can reach Gojo inside Infinity. It has no walls, and it cuts through Gojo's shield.
+Exchange 3: Gojo's Hollow Purple. It erases everything in its path and lands on Sukuna.
+The turn (no clean winner): 31.00-34.20 Gojo lands Hollow Purple, Sukuna falls with X eyes, stamp "DOWN!", Gojo line "It's over.", lines "HOLLOW PURPLE HITS." / "ONE MOMENT: IT LOOKS OVER." 34.20-36.60 Sukuna rises, still smiling, stamp "STILL UP!", narrator "Sukuna is still standing. And he is smiling.", lines "HOLLOW PURPLE HIT." / "HE IS STILL SMILING." End card on-screen line "YOU DECIDE." The narration never declares a winner. Both sides stay strong so the comments argue. No comment chips, screenshots, viewer names or viewer comments were used. No art or assets were copied from other channels. All art is drawn in canvas (web30/scene.js). All audio is synthesized in src/audio_gojosukuna.py. Voice lines are TTS from edge-tts.
+
+Spoken voices (edge-tts, human-sounding neural voices):
+Narrator: en-US-AndrewNeural, deep, pitch -4Hz (0% rate, faster on hook lines).
+Gojo: en-US-BrianNeural, confident and cool, rate +6%, pitch +2Hz.
+Sukuna: en-US-GuyNeural, low and menacing, rate -4%, pitch -12Hz.
+Voice lines: "One man cannot be touched. One will not stay down." / "Infinity versus a domain that never misses." / "Gojo's case: Infinity stops every attack before it lands." / Gojo: "You can't touch me." / "Sukuna's domain has no barrier. It cuts everything inside." / Sukuna: "Malevolent Shrine." / "An open barrier can reach Gojo inside Infinity." / Sukuna: "You're still in my range." / "Gojo's answer: Hollow Purple. It erases everything in its path." / Gojo: "Hollow Purple." / "Two finishing moves. One collision." / Sukuna: "Dismantle." / "One moment: it looks like Gojo has won." / Gojo: "It's over." / "Sukuna is still standing. And he is smiling." / "New matchup every week. Follow so you never miss one." / "Who wins? You decide. Tell me in the comments."
+Voice files: assets/voice/gojosukuna/ (gen_voices.py, 17 mp3, lines.json). No voice lines overlap.
+
+Timing (43.60 s, same 1v1 debate shape as Goku vs Luffy and Saitama vs Goku):
+0.00-4.60  Hook. Frame 0 shows "GOJO vs SUKUNA" big with "WHO WINS?" under it and both faces split screen (Gojo left, Sukuna right), chip "GOJO vs SUKUNA · THE 1v1 DEBATE". 0.12 "One man cannot be touched. One will not stay down." (ends 2.09). 2.60 "Infinity versus a domain that never misses." (ends 4.34). On screen: "ONE CANNOT BE TOUCHED." / "ONE WILL NOT STAY DOWN." / "THREE EXCHANGES. ONE QUESTION."
+4.60-9.80  EXCHANGE 1 · GOJO: INFINITY. 4.68 "Gojo's case: Infinity stops every attack before it lands." (ends 7.83). 8.20 Gojo: "You can't touch me." (ends 8.97). Lines: "EVERY ATTACK STOPS" / "BEFORE IT TOUCHES HIM." Emblem: glowing Infinity ring and lemniscate bubble around Gojo, red slashes frozen at the edge with impact sparks.
+9.80-15.00  EXCHANGE 1 · SUKUNA: MALEVOLENT SHRINE. 9.88 "Sukuna's domain has no barrier. It cuts everything inside." (ends 13.10). 13.30 Sukuna: "Malevolent Shrine." (ends 14.43). Lines: "NO BARRIER. NO ESCAPE." / "IT CUTS EVERYTHING INSIDE." Emblem: horned-skull shrine with fangs, bone pillars and red slashes cutting across the domain.
+15.00-20.00  EXCHANGE 2 · SUKUNA: OPEN BARRIER. 15.08 "An open barrier can reach Gojo inside Infinity." (ends 17.48). 17.75 Sukuna: "You're still in my range." (ends 18.99). Lines: "NO WALLS. IT REACHES" / "GOJO INSIDE INFINITY." Emblem: open-barrier domain with a broken dashed boundary, shrine on the left, Gojo inside a blue Infinity bubble on the right, crimson slash waves cutting through the bubble.
+20.00-25.60  EXCHANGE 3 · GOJO: HOLLOW PURPLE. 20.08 "Gojo's answer: Hollow Purple. It erases everything in its path." (ends 23.67). 23.82 Gojo: "Hollow Purple." (ends 24.50). Lines: "IT ERASES EVERYTHING" / "IN ITS PATH." Emblem: blue and red streams crushed into a white-violet sphere with erasing shock rings.
+25.60-31.00  THE CLASH · BOTH: PURPLE vs SHRINE. 25.68 "Two finishing moves. One collision." (ends 27.59). 27.85 Sukuna: "Dismantle." (ends 28.61). Lines: "TWO FINISHING MOVES." / "ONE COLLISION." Emblem: Gojo with Hollow Purple on the left, Sukuna with red slashes on the right, both colliding in a split purple-red impact core.
+31.00-34.20  THE TURN · GOJO: GOJO LANDS IT. 31.08 "One moment: it looks like Gojo has won." (ends 33.06). 33.22 Gojo: "It's over." (ends 33.66). Stamp "DOWN!". Lines: "HOLLOW PURPLE HITS." / "ONE MOMENT: IT LOOKS OVER." Emblem: Hollow Purple beam hits Sukuna, who is tilted down with X eyes.
+34.20-36.60  THE TURN · SUKUNA: SUKUNA RISES. 34.26 "Sukuna is still standing. And he is smiling." (ends 36.66). Stamp "STILL UP!". Lines: "HOLLOW PURPLE HIT." / "HE IS STILL SMILING." Emblem: Gojo still on his feet left, Sukuna rising right with a wide grin and red aura; both sides stay in the fight.
+36.60-43.60  End card. Follow ask with reason first: 36.82 "New matchup every week. Follow so you never miss one." (ends 39.61). On screen: "NEW MATCHUP EVERY WEEK", "FOLLOW SO YOU NEVER MISS ONE", "+ FOLLOW". Then the question: 39.95 "Who wins? You decide. Tell me in the comments." (ends 42.88). On screen from 39.95: "YOU DECIDE." (large), "WHO WINS?", "TELL ME IN THE COMMENTS", "COMMENT YOUR PICK", "FOLLOW FOR THE NEXT MATCHUP". +FOLLOW card appears at 40.60 and holds for the last 3.00 s, pulsing, with impact ring at 42.70.
+
+File:
+out/vyrox_gojo_vs_sukuna.mp4 (52,755,065 bytes)
+Format: 1080x1920 (9:16) · 30 fps · H.264 High + AAC LC stereo 48 kHz
+Length: 43.60 s (00:00:43.60), 30 fps, 1308 frames
+Loudness (EBU R128 on final file): -14.0 LUFS integrated, LRA 2.0 LU, true peak -1.3 dBFS
+Decode check: clean, exit 0
+Frame 0: out/gojosukuna_frame0.jpg; last frame: out/gojosukuna_lastframe.jpg
+Preview frames: out/gojosukuna_preview/ and out/gojosukuna_preview2/
+Hook line 1 spoken 0.12-2.09; second hook line 2.60-4.34 (ends before 4.60).
+
+Audio checks:
+Master assets/audio/gojosukuna_master.wav: -14.0 LUFS integrated, true peak -1.5 dBFS (final AAC file: -1.3 dBFS). Target: -14 LUFS, true peak -1 to -2 dBFS. Two-pass ffmpeg loudnorm.
+Mix report: assets/audio/gojosukuna_mix_report.json
+SBR (voice over ducked music, before master): mean 12.0 dB, min 10.5 dB, max 13.4 dB. All 17 voice lines are 10.5 to 13.4 dB over music. No overlap of voice lines.
+Voices (edge-tts): en-US-AndrewNeural (narrator), en-US-BrianNeural (Gojo), en-US-GuyNeural (Sukuna). 17 lines.
+All music and effects synthesized (src/audio_gojosukuna.py): taiko, kick, snare, hats, pads, choir, brass, risers, impacts, thunder, plus custom slash swishes and Hollow Purple energy blasts. No copyrighted audio.
+
+Video checks:
+All visuals drawn procedurally in canvas (web30/scene.js): original Gojo head (spiky white hair, black blindfold with knot tails, Six Eyes in cyan when uncovered, high-collar dark jacket; blind, eyes, serious, down moods) and original Sukuna head (pink spiky hair, red eyes, second pair of eyes, black curse marks, fanged grin, white kimono; grin, serious, down moods). Original emblems: Infinity shield with blocked slashes, Malevolent Shrine with horned skull roof and fangs, open-barrier domain reaching Gojo through his Infinity shield, Hollow Purple orb, Hollow Purple vs Shrine clash, Hollow Purple landing on Sukuna, and Sukuna rising while Gojo is still standing. No copyrighted footage.
+
+Thumbnails:
+out/gojosukuna_thumbnail_169.jpg (1920x1080, 281,645 bytes), out/gojosukuna_thumbnail_916.jpg (1080x1920, 267,852 bytes). Drawn in web30/thumb.html. Split screen blue (Gojo) and red (Sukuna) with both faces, "GOJO vs SUKUNA" big, "WHO WINS?" under it, VYROX® mark and "THE 1v1 DEBATE".
+
+UPLOAD
+Status: NOT UPLOADED. Built and checked on 2026-12-29.
+Staged for the upload tool in goku7756865-crypto/vyrox-upload-staging on main, folder upload18:
+upload18/gojo_vs_sukuna.mp4 — commit 1cbefab5983c679fb1de454af8df4a67bc9981b2 — 52,755,065 bytes
+upload18/gojosukuna_thumb_169.jpg — commit 0ce58dfd776e23108dff1907fad70e0e5fe5b608 — 281,645 bytes
+upload18/gojosukuna_thumb_916.jpg — commit e3695306419a203663ee1ae86a9c2eeb85994100 — 267,852 bytes
+upload18/metadata_gojosukuna.txt — staged copy of this file (same bytes)
+Thumbnail is not set by the API; add out/gojosukuna_thumbnail_916.jpg (or _169) in YouTube Studio. Pinned comment must be pinned by hand in Studio (the API cannot pin). Schedule must be set by hand in Studio for the 2026-01-03 1:45pm IST slot. Category is 24 (Entertainment). Made for kids is false.
+Do not upload to YouTube from here.
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED.
