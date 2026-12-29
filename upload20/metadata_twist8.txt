@@ -1,0 +1,114 @@
+TWIST REALM - Episode 008: "THE MIRROR THAT REMEMBERED EVERYTHING" (concept 3 of the 30-video plan, Pillar A, Mia's first episode, standalone, no Ethan)
+Slot: 2026-12-29 at 13:45 IST.
+Video file: out/vyrox_twist_realm_ep008_the_mirror_that_remembered_everything.mp4
+Thumbnails: out/twist8_thumbnail_169.jpg (1920x1080), out/twist8_thumbnail_916.jpg (1080x1920)
+
+TITLE
+The Mirror That Remembered Everything | TWIST REALM
+
+DESCRIPTION
+The mirror showed things she had completely forgotten.
+
+Mia buys an old mirror at a house clearance. She hangs it in her hallway, and at first it shows only the hallway. Then small things come back. A kitchen she does not remember. A song she has never learned. A hand resting on her shoulder. Then the mirror shows her a memory she was told never happened: a birthday, a kitchen full of gold light, her mother's hand on her shoulder, and in the corner a second Mia already looking out. She checks the old albums. No kitchen. No cake. No song. Her mother had always said it never happened. The mirror was not finished. It shows her the last thing it kept: herself, stepping into the glass. And behind the glass, her own face turns to look at the room she just left. The mirror is empty. Then, one beat late, her reflection arrives. Watch until the end. It remembered her coming back. Welcome to TWIST REALM, every ending hides a secret. Subscribe for more cinematic animated mysteries, suspenseful stories and unexpected plot twists. #TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+TAGS (15)
+mystery animation, animated mystery, plot twist stories, cinematic animation, suspense stories, mystery shorts, animated thriller, haunted mirror, old mirror, forgotten memories, twist ending, surreal story, Twist Realm, VYROX, animated short film
+
+HASHTAGS
+#TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+PINNED COMMENT (for Vexor to pin by hand in YouTube Studio; the API cannot pin)
+What would your mirror show you? 🪞 Mia's mirror showed her a memory she was told never happened. Tell me what yours would bring back below. 👇 Follow Twist Realm so your stories never lose their way back to you!
+
+FIVE TITLE OPTIONS
+1. The Mirror That Remembered Everything | TWIST REALM (used)
+2. The Mirror Showed Things She Had Completely Forgotten | TWIST REALM
+3. She Found Her Own Face Behind the Glass | TWIST REALM
+4. It Remembered Her Coming Back | TWIST REALM
+5. The Mirror Was Not Finished | TWIST REALM
+
+THUMBNAIL (drawn for both sizes in web22/thumb.html)
+The old arched mirror in a cold blue room, with Mia's face inside the glass looking out, a second Mia in a dark red sweater seen from behind in front of it. Headline states the claim: "THE MIRROR SHOWED THINGS SHE HAD COMPLETELY FORGOTTEN." (COMPLETELY and FORGOTTEN in electric blue) plus the chip "THE MIRROR THAT REMEMBERED EVERYTHING", the TWIST REALM eye mark and "EVERY ENDING HIDES A SECRET." No other text, no watermark.
+
+STORY AND TIMELINE (90.00 s, 30 fps, 2700 frames)
+Hook 0.00-11.20: the house clearance room, dust sheets and stacked boxes, the old mirror leaning on the wall with a price tag. Frame 0 shows the hook line "THE MIRROR SHOWED THINGS SHE HAD COMPLETELY FORGOTTEN." (visible from t=0, no fade-in).
+  0.15 "The mirror showed things she had completely forgotten." (hook line, ends 2.67 s)
+  4.55 "Mia bought it at a house clearance. An old mirror, for almost nothing."
+  8.62 "No one in the house had stayed long enough to miss it."
+Home 11.20-23.20: Mia hangs the mirror in her hallway. At first the glass shows only the hallway, then it wakes (ripples at 17.2 s) and something more appears.
+  11.75 "She hung it in the hallway of her small apartment."
+  15.35 "At first, it showed her only the hallway. Then it showed her more."
+Small things 23.20-36.00: cold blue echoes inside the glass. A kitchen she does not remember (kettle, toast, empty table). A song she never learned (an old radio, floating notes). A hand resting on her shoulder.
+  23.35 "Small things came back first. A kitchen she did not remember."
+  27.20 "The smell of toast. A song she had never learned."
+  31.60 "Then a hand, resting on her shoulder."
+Warm gold memory 36.00-50.40 (the only warm gold beat in the film): a birthday kitchen, gold window and lamp, cake with five candles, her mother's hand on her shoulder, and in the wall mirror a second Mia already looking out.
+  36.35 "The mirror showed her a memory she was told never happened."
+  40.00 "A birthday. A kitchen full of gold light. A hand on her shoulder."
+  45.30 "You were never supposed to remember this." (memory Mia, inside the glass)
+  47.80 "In the corner, a second Mia was already looking out." (camera pans to the second Mia in the mirror)
+Albums 50.40-60.00: she checks the old albums on the cold floor: empty photo slots, question marks, torn corners, the mirror glowing at the right edge.
+  50.75 "She checked the old albums. No kitchen. No cake. No song."
+  55.45 "Her mother had always said it never happened."
+  57.78 "Then why do I remember it?" (Mia)
+  59.05 "The mirror was not finished."
+Turning point 60.00-74.00: the mirror becomes a door. Mia walks up to the glass and reaches in; she steps through into the hallway behind the glass; then her own face turns back to look at the room she just left.
+  61.00 "Then it showed her the last thing it had kept."
+  64.40 "Herself. Stepping into the glass."
+  67.40 "You came back." (memory Mia, from inside the glass)
+  69.20 "Behind the glass, her own face turned to look at the room she had just left."
+Empty mirror, late reflection 74.00-82.00: the mirror is empty, the hallway is empty. Four clear clock beats (76.15-77.95). At 78.30 her reflection arrives, a half step out of place, with an after-image ghost. Final on-screen line appears at 79.35 s.
+  74.40 "The mirror was empty."
+  76.40 "Then, one beat late, her reflection arrived."
+  79.60 "It remembered her coming back." (final line, also on screen: "IT REMEMBERED HER COMING BACK.")
+End card 82.00-90.00:
+  82.35 "Follow so your stories never lose their way back to you." (follow ask WITH the reason; on screen too; + FOLLOW button pops at 83.25)
+  85.60 "What would your mirror show you? Tell me below." (one easy end question tied to the story; big on screen, pulses on the spoken line)
+  87.00-90.00 the + FOLLOW button pulses for the last 3 seconds.
+
+CHARACTER LOCK
+Mia: young woman, shoulder-length black hair, dark red sweater. New standalone character, drawn in canvas (drawMiaHead / drawMiaBack / drawMemoryGold child).
+Memory Mia: the same face inside the glass in the gold memory and in the last reflection, lit warm in the memory and cold cyan behind the glass.
+The mother: warm gold cardigan and bun, seen only in the gold memory, hand on Mia's shoulder.
+Voices (edge-tts): narrator en-US-AndrewNeural (slow, low). Mia: en-US-AvaNeural. Memory Mia: en-US-JennyNeural (soft, slower; gold memory and the word from behind the glass only).
+Soft universe link: same TWIST REALM look (midnight blue, navy, charcoal, electric blue and cyan highlights, warm gold only for the one true memory), same eye mark, same score palette and master chain as Ep 001 and Ep 006. The old mirror and the old hallway feel like the same world. Ethan is not named.
+
+COMMENT CHIPS
+No viewer quotes are used in this video. No quote is invented. The YouTube API was not called.
+
+FILE CHECKS (final file out/vyrox_twist_realm_ep008_the_mirror_that_remembered_everything.mp4, 28,929,379 bytes)
+Length: 90.00 s (00:01:30.00), 30 fps, 2700 frames
+Video: H.264 High, yuvj420p, 1080x1920 (SAR 1:1, DAR 9:16), 30 fps, 2368 kb/s (same encode settings as Ep 007)
+Audio: AAC LC, 48000 Hz, stereo, 194 kb/s
+Loudness (EBU R128 on final file): -14.0 LUFS integrated, LRA 3.0 LU, true peak -1.8 dBFS
+First 2 s: mean -15.1 dB, max -3.7 dB
+Decode check: clean, no errors (full decode exit 0)
+Frames checked: out/twist8_final/sheet.jpg (36 frames), out/twist8_frame0.jpg, out/twist8_final/hook_strip_0-2.7s.jpg (frames 0, 15, 30, 45, 60, 75, 81); viewed. Frame 0 shows the hook line, readable at phone size. The + FOLLOW button pulses from 87.0 s to the end; seen enlarged with its ring at 88.6 s and 89.6 s.
+Render source: out/twist8_video_540.mp4 (5 chunks x 540 frames: 0-540, 540-1080, 1080-1620, 1620-2160, 2160-2700), scaled to 1080x1920 + unsharp
+
+AUDIO CHECKS
+Master assets/audio/twist8_master.wav: -14.0 LUFS, LRA 3.1 LU, peak -1.9 dBFS (same compressor + limiter chain as Ep 007 on twist8_final.wav, volume 5.4 dB)
+Mix report: assets/audio/twist8_mix_report.json
+Voice over ducked music (SBR): mean 22.1 dB, min 12.6 dB (line n14 under the riser into the turning point). No overlap of voice lines (overlaps: none).
+All music and effects synthesized (src/audio_twist8.py): old-house room tone, glass tings, mirror ripples, paper turns in the albums, the lullaby "song" (thin and cold in the small-memory beat, full and warm in the gold memory), clock ticks for "one beat late", warm music-box/choir/pad for the one memory, glass sweep and impacts for the step into the mirror, end-card chimes. No copyrighted audio.
+
+VIDEO CHECKS
+Original art drawn in canvas by us (web22/scene.js): the house clearance room and old arched mirror, Mia's hallway, the blue kitchen echo, the radio and floating notes, the hand on her shoulder, the gold birthday memory with the second Mia in the wall mirror, the albums with empty slots, the step into the glass and the face turning back, the empty mirror and the late reflection, the ending and end card. No photo references, no copyrighted footage, no image generation. Picture and captions share timings from out/twist8_timeline.json. Look: midnight blue, navy and charcoal with electric blue and cyan highlights; warm gold only in the memory.
+
+PRE-UPLOAD CHECKLIST
+1. First 2 seconds make you curious: YES. Frame 0 states the hook line; the voice line starts at 0.15 s and ends at 2.67 s.
+2. Story is easy to follow: YES. One woman, one old mirror, small memories, a gold memory, the albums, the step into the glass, the reflection one beat late.
+3. No useless scene or line: YES. Every shot carries one beat.
+4. Voice and music are clear: YES. Voice 12.6 dB or more above ducked music; loudness -14.0 LUFS, true peak -1.9 dBFS.
+5. Ending has a real twist: YES. The last reflection is her stepping INTO the mirror, her face turns to the room she left, the mirror is empty, and her reflection arrives a beat late.
+6. Title matches the video: YES.
+7. Original: YES. New story, new character, new synthesized score, all art new.
+8. Captions read well on a phone: YES. Bold white, electric blue key words, lower middle, timed to the voice track; checked on frames.
+
+UPLOAD
+Status: NOT UPLOADED. Built and checked only. The YouTube API was not called (daily quota is out).
+Planned: Public upload on 2026-12-29 at 13:45 IST, account youtube_cheth-bonito (VYROX, UC661tVGgTgdupwsP6_-YUOA), categoryId 24 (Entertainment), made for kids false, language English.
+Thumbnail is not set by the API; add out/twist8_thumbnail_916.jpg (or _169) in YouTube Studio. Pinned comment must be pinned by hand in Studio (the API cannot pin).
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED (planned for 2026-12-29 13:45 IST).
