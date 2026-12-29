@@ -1,0 +1,51 @@
+VYROX - LUFFY vs NARUTO: Who Wins? - YouTube Short metadata
+Schedule slot: 2026-01-03 13:45 IST is used by the previous Short; THIS Short is for 2026-01-05 13:45 IST.
+Format: YouTube Short, vertical 1080x1920, 30 fps, 43.6 s
+
+TITLE (exact):
+Luffy vs Naruto: Who Wins? 😱 | VYROX
+
+DESCRIPTION (exact):
+Luffy cannot be hurt by normal blows, and Naruto never runs out of fighters. Two of anime's biggest names finally collide.
+
+Luffy's case: Gear 5 turns his rubber body into a cartoon. Rasengan bounces off. Every hit becomes a joke, and his Bajrang Gun hits like a mountain.
+Naruto's case: Shadow Clones and Rasengan attack from every side. Kurama's chakra mode gives him tails, speed, and power. His Sage of Six Paths form is his strongest.
+The turn: Bajrang Gun lands, and for one moment it looks over. Then Naruto rises, and he is smiling.
+
+Who wins? Does the rubber man bounce back, or does the ninja outlast him? You decide. Tell me in the comments, and follow for the next matchup.
+#VYROX #Luffy #Naruto #OnePiece #Anime #WhatIf #AnimeDebate #Shorts
+
+TAGS (24, paste as one comma-separated line):
+luffy vs naruto, luffy vs naruto who wins, luffy gear 5, naruto uzumaki, naruto sage of six paths, kurama chakra mode, bajrang gun, shadow clone jutsu, rasengan, one piece, naruto shippuden, gear 5, toon force, anime debate, anime what if, anime power scaling, who would win, luffy vs naruto debate, naruto vs luffy, anime shorts, 1v1, anime matchup, vyrox, seventh hokage
+
+PINNED COMMENT (exact):
+Luffy wins? Naruto wins? 😱 Gear 5 turns hits into jokes, but Naruto has clones, Kurama and Sage of Six Paths. Drop your pick below! 👇 Follow VYROX for the next fight.
+
+CATEGORY: 24 (Entertainment)
+MADE FOR KIDS: false (No, it is not made for kids)
+LANGUAGE: English
+
+STAGING FOLDER: upload19/ on goku7756865-crypto/vyrox-upload-staging, branch main
+- upload19/luffy_vs_naruto.mp4
+- upload19/luffynaruto_thumb_169.jpg
+- upload19/luffynaruto_thumb_916.jpg
+- upload19/metadata_luffynaruto.txt
+
+STAGED FILES (verified in upload19/ on main):
+- upload19/luffy_vs_naruto.mp4 - 46,650,218 bytes - sha256 8c94cee353f8df10fb2d68e185e4c4d3bb0eb31a3cc508acf914e4050eb9b833 - blob 005f041a82ee30512882987b18fb74c2d6e4393d - commit 1f98a0e1b44df13aea37de8e3ea130165e1e496c
+- upload19/luffynaruto_thumb_169.jpg - 287,547 bytes - sha256 32bcb22a816b6b3798dfdd4d92785871883983fa1761d1516212ca26545c2bee - blob 52a507973383ff58b8ae65c21afc92ac81492ce7 - commit 52f84a5511bd002df04d89e655f6e8bd2b646923
+- upload19/luffynaruto_thumb_916.jpg - 277,062 bytes - sha256 90f1998190eee8726aed218ae8d85fae69af806d89d897485dbccff75cc386b3 - blob 86166c36855db24e62d18764bb4b2a83247a7d88 - commit 8b2e5b6c7382b2cb876d6fe10618f0516bba8852
+- upload19/metadata_luffynaruto.txt - staged as a byte-identical copy of this file
+
+PRODUCTION NOTES (for the user; do not paste into YouTube):
+- Video: 1080x1920, 30 fps, 1308 frames, 43.60 s. H.264 High + AAC-LC stereo 48 kHz. Final file: -14.0 LUFS, true peak -1.2 dBFS, decode clean (exit 0).
+- Audio master: assets/audio/luffynaruto_master.wav, -14.0 LUFS integrated, true peak -1.5 dBFS, LRA 2.3 LU.
+- Voice-over-music gap on the premaster mix: 10.5 to 13.2 dB, mean 12.1 dB across 17 voice lines, no overlaps.
+- Voices: narrator en-US-AndrewNeural (deep); Luffy en-US-BrianNeural; Naruto en-US-RogerNeural.
+- Structure: hook 0-4.60; Exchange 1 Naruto Shadow Clones and Rasengan (4.60-9.80) vs Luffy Gear 5 rubber body (9.80-15.00); Exchange 2 Naruto Kurama chakra mode (15.00-20.00) vs Luffy Gear 5 toon force (20.00-25.60); Exchange 3 Sage of Six Paths vs Bajrang Gun (25.60-31.00); The Turn: Luffy lands it (31.00-34.20), Naruto rises smiling (34.20-36.60); follow ask with reason (36.82-39.61); question (39.95-42.88); +FOLLOW card holds from 40.60 to 43.60 (last 3.00 s).
+- No winner is declared in the narration. Both fighters stay strong, and the video ends on "YOU DECIDE."
+- No comment chips, viewer names, or viewer comments appear.
+- All music, sound effects, and character art are original and synthesized/drawn for this Short. No third-party footage, music, or audio samples.
+- Frame 0 shows "LUFFY vs NARUTO", "WHO WINS?", and both faces, readable with sound off.
+- Thumbnails: 16:9 is 1920x1080; 9:16 is 1080x1920.
+- Manual steps still needed in YouTube Studio: upload the mp4, set the 16:9 or 9:16 thumbnail, schedule for 2026-01-05 13:45 IST, set category 24 and made for kids false, paste the pinned comment and pin it. Nothing has been uploaded to YouTube.
