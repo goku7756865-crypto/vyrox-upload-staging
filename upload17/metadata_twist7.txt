@@ -1,0 +1,119 @@
+TWIST REALM - Episode 007: "THE CITY THAT FORGOT ITS PEOPLE" (concept 2 of the 30-video plan, Pillar A, standalone, no Ethan)
+Slot: 2026-12-28 at 20:00 IST.
+Video file: out/vyrox_twist_realm_ep007_the_city_that_forgot_its_people.mp4
+Thumbnails: out/twist7_thumbnail_169.jpg (1920x1080), out/twist7_thumbnail_916.jpg (1080x1920)
+
+TITLE
+The City That Forgot Its People | TWIST REALM
+
+DESCRIPTION
+Everyone remembered the city. But the city remembered nobody.
+
+A man walks home through his own city at night. Every building wears a brass name plate, and every plate carries a name he has never heard. He checks the city records. Every name is filed. Every name is empty. He asks a night guard. Each answer makes the city emptier. Then he finds one plate with no name, blank and freshly polished. He walks faster. His own street. His own building. His own name on the plate. But the building was never built. A bare lot, a post, and a plate. Watch until the end. The city forgot him first. Welcome to TWIST REALM, every ending hides a secret. Subscribe for more cinematic animated mysteries, suspenseful stories and unexpected plot twists. #TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+TAGS (15)
+mystery animation, animated mystery, plot twist stories, cinematic animation, suspense stories, mystery shorts, animated thriller, name plate, empty city, bare lot, twist ending, surreal story, Twist Realm, VYROX, animated short film
+
+HASHTAGS
+#TwistRealm #MysteryAnimation #PlotTwist #AnimatedStories #YouTubeShorts
+
+PINNED COMMENT (for Vexor to pin; the API cannot pin)
+What name is on your building? 🏙️ Everyone remembered the city, but the city remembered nobody. Tell me below! 👇 Follow Twist Realm so you never lose your way back here!
+
+FIVE TITLE OPTIONS
+1. The City That Forgot Its People | TWIST REALM (used)
+2. Everyone Remembered the City. The City Remembered Nobody. | TWIST REALM
+3. Every Building Had a Name. None of Them Were Real. | TWIST REALM
+4. He Found His Own Name on an Empty Lot | TWIST REALM
+5. The Blank Name Plate | TWIST REALM
+
+THUMBNAIL (drawn for both sizes in web21/thumb.html)
+Night city skyline and a bare lot with a post and a glowing name plate reading DANE MORROW; the man in a dark coat stands with his back to us. Headline states the claim: "EVERYONE REMEMBERED THE CITY. BUT THE CITY REMEMBERED NOBODY." (NOBODY in electric blue) plus the chip "THE CITY THAT FORGOT ITS PEOPLE", the TWIST REALM eye mark and "EVERY ENDING HIDES A SECRET." No other text, no watermark.
+
+STORY AND TIMELINE (90.00 s, 30 fps, 2700 frames)
+Hook 0.00-11.60: night skyline, every building wears a cold brass plate. Frame 0 shows the hook line "EVERYONE REMEMBERED THE CITY. BUT THE CITY REMEMBERED NOBODY." (visible from t=0, no fade-in).
+  0.15 "Everyone remembered the city. But the city remembered nobody." (hook line, ends 3.44 s)
+  5.20 "At night, one man walked through streets he had known all his life."
+  9.30 "Every building wore a brass name plate."
+Plates 11.60-23.60: the man walks past a row of brass plates with names of people who never existed (MARA VOSS, ELIAN CRANE, JUNE HALSTED, OTIS VALE, REN KELL, SILA MARR).
+  12.30 "He read the first one. Then the next."
+  15.20 "Who is Mara Voss?" (the man)
+  17.10 "He knew no one with those names."
+  19.80 "The names looked real. None of them belonged to anyone."
+Records 23.60-35.80: records office, the city register terminal shows 0 MATCHES; the ledger says NO RECORD for every name.
+  24.20 "He checked the city records."
+  26.60 "Every name was filed. Every name was empty."
+  30.10 "No birth. No death. No family. Who entered these names?" (the man, close-up)
+  (the quiet street again 34.90-35.80)
+Guard 35.80-51.60: a night guard sits under a broken, flickering lamp. Each answer makes the city emptier.
+  37.00 "A night guard sat under a broken lamp."
+  40.20 "Who lives in this building?" (the man)
+  42.30 "Everyone who belongs here." (the night guard)
+  45.40 "And the people on this plate?" (the man)
+  47.30 "They belong here too." (the night guard)
+  49.60 "Each answer made the city emptier."
+Warm gold memory 51.60-60.20 (the only warm gold beat in the film):
+  52.60 "For a moment, he remembered a warm window. A woman calling him home."
+  57.20 "You're late. Dinner is cold." (the woman, warm gold kitchen)
+  (memory fades back to blue)
+Turning point 60.20-68.40: one plate with no name, blank and freshly polished (bright plate chime + polish shimmer + cold reveal flash at 60.20).
+  60.80 "Then he found one plate with no name."
+  64.40 "It was blank, and freshly polished."
+  66.90 "Someone polished this tonight." (the man)
+Walk and arrival 68.40-75.50: he walks faster (faster steps and footsteps), then his own building with his own name on the plate: DANE MORROW, 12 HALLOW STREET.
+  68.90 "He walked faster. He knew where he was going."
+  71.80 "His own street. His own building. His own name on the plate."
+Bare lot 75.50-83.40: hard cut with flash at 75.50 to a bare lot with a foundation outline that was never built, a wooden post and the brass plate DANE MORROW.
+  75.80 "But the building was gone."
+  77.40 "I live here. I have always lived here." (the man)
+  79.90 "A bare lot. A post. A plate."
+  82.62 "The city forgot you first." (final line on screen too: "THE CITY FORGOT YOU FIRST.")
+End card 83.40-90.00:
+  84.30 "Follow so you never lose your way back here." (follow ask WITH the reason; on screen too; + FOLLOW button pops at 84.25)
+  86.50 "What name is on your building? Tell me below." (one easy end question tied to the story; big on screen, pulses on the spoken line)
+  87.00-90.00 the + FOLLOW button pulses for the last 3 seconds.
+
+CHARACTER LOCK
+The man: new standalone character, no Ethan. Dark short hair, tired eyes, navy coat. Drawn in canvas (drawManHead / drawManBack).
+Night guard: older man, grey hair at the sides, navy uniform and cap, flat and tired. Drawn in canvas (drawGuardHead).
+Voices (edge-tts): narrator en-US-AndrewNeural (slow, low). The man: en-US-BrianNeural. The night guard: en-US-GuyNeural (slower and lower, tired). Memory woman: en-US-JennyNeural (warm gold memory only).
+
+COMMENT CHIPS
+No viewer quotes are used in this video. No quote is invented. The YouTube comment API was not retried (it returned access forbidden last time).
+
+FILE CHECKS (final file out/vyrox_twist_realm_ep007_the_city_that_forgot_its_people.mp4, 33,025,670 bytes)
+Length: 90.00 s (00:01:30.00), 30 fps, 2700 frames
+Video: H.264 High, yuvj420p, 1080x1920 (SAR 1:1, DAR 9:16), 30 fps, 2733 kb/s (same as Ep 006)
+Audio: AAC LC, 48000 Hz, stereo, 193 kb/s
+Loudness (EBU R128 on final file): -14.0 LUFS integrated, LRA 2.2 LU, true peak -1.8 dBFS
+First 2 s: mean -15.6 dB, max -1.9 dB
+Decode check: clean, no errors (full decode exit 0)
+Frames checked: out/twist7_final/sheet.jpg (30 frames), out/twist7_frame0.jpg, out/twist7_final/hook_strip_0-2.7s.jpg (frames 0, 15, 30, 45, 60, 75, 81); viewed. Frame 0 shows the hook line, readable at phone size.
+Render source: out/twist7_video_540.mp4 (5 chunks x 540 frames: 0-540, 540-1080, 1080-1620, 1620-2160, 2160-2700), scaled to 1080x1920 + unsharp
+
+AUDIO CHECKS
+Master assets/audio/twist7_master.wav: -14.0 LUFS, LRA 2.2 LU, peak -1.9 dBFS (compressor + limiter chain on twist7_final.wav: acompressor threshold -20 dB ratio 4 attack 80 release 400 makeup 1 detection rms, volume 5.7 dB, alimiter 0.80 attack 3 release 60)
+Mix report: assets/audio/twist7_mix_report.json
+Voice over ducked music (SBR): mean 22.7 dB, min 12.5 dB (line n19 under the lot impact). No overlap of voice lines (overlaps: none in the mix report).
+All music and effects synthesized (src/audio_twist7.py): night city air tone, fine mist, cold plate chimes, records page rustles, broken lamp buzz with flicker, warm music-box/choir/warm pad for the one memory, polish shimmer and bright plate tone for the blank plate turning point, empty-lot wind, end-card chimes. No copyrighted audio.
+
+VIDEO CHECKS
+Original art drawn in canvas by us (web21/scene.js): night skyline with cool brass plates, the street, the row of plates, the records office with register terminal and ledgers, the man's face, the night guard booth with broken lamp, the warm gold memory window, the blank polished plate, his building with his name, the bare lot with a post and plate, the ending and end card. No photo references, no copyrighted footage, no image generation. Picture and captions share timings from out/twist7_timeline.json. Look: midnight blue, navy and charcoal with electric blue and cyan highlights; warm gold only in the memory.
+
+PRE-UPLOAD CHECKLIST
+1. First 2 seconds make you curious: YES. Frame 0 states the hook line; the voice line starts at 0.15 s and ends at 3.44 s.
+2. Story is easy to follow: YES. One man, one night, a row of plates, records, a guard, one blank plate, his own name on a bare lot.
+3. No useless scene or line: YES. Every shot carries one beat; all 29 spoken lines move the story.
+4. Voice and music are clear: YES. Voice 12.5 dB or more above ducked music; loudness -14.0 LUFS, true peak -1.9 dBFS.
+5. Ending has a real twist: YES. His own plate is on a bare lot that was never built; the city forgot him first, and it is still erasing him.
+6. Title matches the video: YES.
+7. Original: YES. New place, new character, new synthesized score, all art new.
+8. Captions read well on a phone: YES. Bold white, electric blue key words, lower middle, timed to the voice track; checked on frames.
+
+UPLOAD
+Status: NOT UPLOADED. Built and checked only.
+Planned: Public upload on 2026-12-28 at 20:00 IST, account youtube_cheth-bonito (VYROX, UC661tVGgTgdupwsP6_-YUOA), categoryId 24 (Entertainment), made for kids false, language English.
+Thumbnail is not set by the API; add out/twist7_thumbnail_916.jpg (or _169) in YouTube Studio. Pinned comment must be pinned by hand in Studio (the API cannot pin).
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED (planned for 2026-12-28 20:00 IST).
