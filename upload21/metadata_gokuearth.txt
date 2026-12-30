@@ -1,0 +1,53 @@
+VYROX - YouTube Short metadata (How Long Would It Take Goku To Destroy the Earth?)
+Built 2026-12-30. NOT UPLOADED.
+Slot: 2026-01-07 13:45 IST, channel VYROX (youtube_cheth-bonito).
+Format: YouTube Short, vertical 1080x1920, 30 fps, 43.0 s
+
+TITLE (exact):
+How Long Would It Take Goku To Destroy the Earth? 💀 | VYROX
+
+DESCRIPTION (exact):
+Most people say one Kamehameha. The timer says something else. How long would it take Goku to destroy the Earth?
+
+Stage 1 - a city: one Kamehameha clears it. About 6 seconds.
+Stage 2 - a continent: about 1,000 cities. One blast every second. 1,000 seconds is about 17 minutes.
+Stage 3 - the whole planet: about 250,000 cities. One blast every second. 250,000 seconds is about 3 days.
+The shock answer: Goku needs about 3 days to destroy the Earth.
+
+This is a simple estimate from feats shown in the anime. Not official math. The timer counts up and stops on each stage.
+
+How long would you say? Guess the time before you watch again. Drop your form and your time below. Follow VYROX for the next power test.
+#VYROX #Goku #DragonBall #Anime #WhatIf #PowerScaling #Shorts #AnimeShorts
+
+TAGS (24, paste as one comma-separated line):
+goku, how long would it take, goku destroy earth, dragon ball, dragon ball super, kamehameha, goku power level, anime power scaling, who is stronger, anime shorts, vyrox, goku vs earth, how long to destroy earth, goku vs planet, dragon ball z, goku ultra instinct, goku feats, earth destruction, kamehameha blast, anime timer, anime what if, who would win, power scaling shorts, goku vs planet earth
+
+PINNED COMMENT (exact):
+Most people say one Kamehameha. I say it takes longer than you think. Drop your form and your time below. Wrong answers only. 👇
+
+CATEGORY: 24 (Entertainment)
+MADE FOR KIDS: false (No, it is not made for kids)
+LANGUAGE: English
+
+STAGING FOLDER: upload21/ on goku7756865-crypto/vyrox-upload-staging, branch main
+- upload21/goku_destroy_earth.mp4
+- upload21/gokuearth_thumb_169.jpg
+- upload21/gokuearth_thumb_916.jpg
+- upload21/metadata_gokuearth.txt
+
+PRODUCTION NOTES (for the user; do not paste into YouTube):
+- Video: 1080x1920, 30 fps, 1290 frames, 43.00 s. H.264 High + AAC-LC stereo 48 kHz. Final file: -14.0 LUFS, true peak checked on the final file. Decode check: see production check file.
+- Audio master: assets/audio/gokuearth_master.wav, -14.0 LUFS integrated, true peak -1.5 dBFS, LRA 1.3 LU.
+- Voice-over-music gap on the premaster mix: 11.9 to 12.0 dB, mean 12.0 dB across 16 voice lines, no overlaps.
+- Voices: narrator en-US-AndrewNeural (deep, confident); Goku en-US-SteffanNeural.
+- Structure: hook 0-5.15; Stage 1 city 5.15-12.00 (timer runs to 00:06.0 and pauses); Stage 2 continent 12.00-20.35 (timer jumps to 16:20, runs to 17:00 and pauses); Stage 3 whole planet 20.35-31.75 (timer jumps to 2.82 days, runs to 3.00 and pauses at 29.90 on the shock answer); Final answer 31.75-40.00; last 3.00 s 40.00-43.00 is "GUESS THE TIME / BEFORE YOU WATCH AGAIN" plus the +FOLLOW card.
+- Frame 0 shows "HOW LONG TO" / "DESTROY THE EARTH?" / "GOKU vs 1 PLANET" with a skull icon, Goku and the Earth, and the running timer. No logo intro.
+- Spoken math: a city = about 6 seconds; a continent = about 1,000 cities, one blast per second = 1,000 seconds = about 17 minutes; the whole planet = about 250,000 cities, one blast per second = 250,000 seconds = about 3 days. The voice says plainly: "This is an estimate, from feats shown in the anime."
+- Follow ask with reason in voice at 37.02: "New test every week. Follow so you never miss one." Then the question at 40.12: "Guess the time before you watch again. How long would you say?"
+- No comment chips, viewer names, or viewer comments appear.
+- All music, sound effects, and character art are original and synthesized/drawn for this Short. No third-party footage, music, or audio samples.
+- Thumbnails: 16:9 is 1920x1080; 9:16 is 1080x1920.
+- Manual steps still needed in YouTube Studio: upload the mp4, set the 16:9 or 9:16 thumbnail, schedule for 2026-01-07 13:45 IST, set category 24 and made for kids false, paste the pinned comment and pin it. Nothing has been uploaded to YouTube.
+
+STATUS
+RENDERED AND CHECKED. NOT UPLOADED.
