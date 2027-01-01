@@ -1,0 +1,19 @@
+IN THIS TOWN - EPISODE: CRYING FLOODS THE ROOM YOU'RE IN (20s PREVIEW)
+=====================================================================
+STATUS: PREVIEW ONLY (NOT UPLOAD-READY FULL 60s SHORT)
+RUNTIME: 20.00 s (Clips 1 & 2 of 6) | 1080x1920 (9:16) | 60 fps | H.264 + AAC 48kHz stereo
+AUDIO: Synthesized cartoon SFX only (NO voiceover, NO captions, ready for ElevenLabs)
+FILES:
+- in_this_town_crying_floods_preview_20s.mp4 (15.2 MB)
+- crying_floods_thumb_916.jpg (1080x1920)
+- crying_floods_thumb_169.jpg (1280x720)
+- elevenlabs_script.txt (full 60s script, 157 words)
+- green_hat_kid_ref.jpg (character reference anchor for Clips 3-6)
+- dad_ref.jpg (character reference anchor for Clips 3-6)
+
+TITLE:
+In This Town, Crying Floods the Whole Room! 💧🏠😭
+
+NOTE:
+Clips 3-6 (0:20-1:00) still need to be generated (image generation quota hit in this session)
+and mixed with the ElevenLabs voiceover before final upload.
